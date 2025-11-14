@@ -1,0 +1,9 @@
+C:\Users\User\source\repos\StudentTransaction_Libre_IT13\StudentTransaction_Libre_IT13\obj\Debug\StudentTransaction_Libre_IT13.csproj.AssemblyReference.cache
+C:\Users\User\source\repos\StudentTransaction_Libre_IT13\StudentTransaction_Libre_IT13\obj\Debug\StudentTransaction_Libre_IT13.Properties.Resources.resources
+C:\Users\User\source\repos\StudentTransaction_Libre_IT13\StudentTransaction_Libre_IT13\obj\Debug\StudentTransaction_Libre_IT13.csproj.GenerateResource.cache
+C:\Users\User\source\repos\StudentTransaction_Libre_IT13\StudentTransaction_Libre_IT13\obj\Debug\StudentTransaction_Libre_IT13.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\StudentTransaction_Libre_IT13\StudentTransaction_Libre_IT13\bin\Debug\StudentTransaction_Libre_IT13.exe.config
+C:\Users\User\source\repos\StudentTransaction_Libre_IT13\StudentTransaction_Libre_IT13\bin\Debug\StudentTransaction_Libre_IT13.exe
+C:\Users\User\source\repos\StudentTransaction_Libre_IT13\StudentTransaction_Libre_IT13\bin\Debug\StudentTransaction_Libre_IT13.pdb
+C:\Users\User\source\repos\StudentTransaction_Libre_IT13\StudentTransaction_Libre_IT13\obj\Debug\StudentTransaction_Libre_IT13.exe
+C:\Users\User\source\repos\StudentTransaction_Libre_IT13\StudentTransaction_Libre_IT13\obj\Debug\StudentTransaction_Libre_IT13.pdb
